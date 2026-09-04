@@ -493,7 +493,7 @@ int SessionAgm::read(Stream *s, int tag __unused, struct pal_buffer *buf, int *s
 
     status = agm_session_read_with_metadata(agmSessHandle, &agm_buffer, &bytes_read);
 
-    PAL_VERBOSE(LOG_TAG, "writing buffer (%zu bytes) to agmSessHandle device returned %u",
+    PAL_VERBOSE(LOG_TAG, "writing buffer (%zu bytes) to agmSessHandle device returned %d",
              buf->size, bytes_read);
 
     if (size)
